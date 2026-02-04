@@ -3,11 +3,11 @@ import { useAuthStore } from '@/store/auth'
 import { Logo } from '@/components/Logo'
 
 const nav = [
-  { to: '/dashboard', label: 'Dashboard', icon: '../../public/assets/images/dashboard-icon.png' },
-  { to: '/dashboard/transactions', label: 'Transactions', icon: '../../public/assets/images/transactions-icon.png' },
-  { to: '/dashboard/invoices', label: 'Invoices', icon: '../../public/assets/images/invoices-icon.png' },
-  { to: '/dashboard/wallets', label: 'My Wallets', icon: '../../public/assets/images/my-wallets-icon.png' },
-  { to: '/dashboard/settings', label: 'Settings', icon: '../../public/assets/images/settings-icon.png' },
+  { to: '/dashboard', label: 'Dashboard', icon: '/assets/images/dashboard-icon.png' },
+  { to: '/dashboard/transactions', label: 'Transactions', icon: '/assets/images/transactions-icon.png' },
+  { to: '/dashboard/invoices', label: 'Invoices', icon: '/assets/images/invoices-icon.png' },
+  { to: '/dashboard/wallets', label: 'My Wallets', icon: '/assets/images/my-wallets-icon.png' },
+  { to: '/dashboard/settings', label: 'Settings', icon: '/assets/images/settings-icon.png' },
 ]
 
 type SidebarProps = {

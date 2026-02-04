@@ -14,7 +14,7 @@ export function AuthLayout() {
       </main>
       <aside className="hidden h-full w-[46.875%] shrink-0 lg:block">
         <img
-          src="../../public/assets/images/NodelabsPhoto.png"
+          src="/assets/images/NodelabsPhoto.png"
           alt=""
           className="h-full w-full object-center"
         />
