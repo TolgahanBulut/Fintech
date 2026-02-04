@@ -4,7 +4,7 @@ Modern finans yönetim platformu - React, TypeScript, Tailwind CSS ile geliştir
 
 ## 🚀 Demo
 
-**Live Demo:** [https://fintech-demo.netlify.app](https://fintech-demo.netlify.app)
+**Live Demo:** [[https://fintech-demo.netlify.app](https://fintech-demo.netlify.app)](https://fintech-dashboard-case.netlify.app/)
 
 ## 📋 Case Study
 
